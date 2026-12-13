@@ -7,8 +7,8 @@
 <title>CommScope Contractor Attendance Portal - Sandeep Biswal G</title>
 <link rel="canonical" href="https://imsbg.github.io/commscope-attendance/">
 <link rel="icon" type="image/png" href="https://ugc.production.linktr.ee/3185d4c0-2ed6-4e02-b0e3-d464551e7f43_canva-design.png?io=true&size=avatar-v3_0">
-<meta name="description" content="Check your CommScope contractor attendance online. Track daily logs and attendance records.">
-<meta name="keywords" content="CommScope contractor attendance, CommScope attendance portal, CommScope worker login, contractor attendance tracking, Sandeep Biswal">
+<meta name="description" content="Check your CommScope contractor attendance online. Track daily logs, shift schedules, and 2026–2027 public holidays.">
+<meta name="keywords" content="CommScope contractor attendance, CommScope attendance portal, CommScope worker login, contractor attendance tracking, Shift Calendar, Sandeep Biswal">
 <meta name="author" content="Sandeep Biswal G">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#4f46e5">
@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://imsbg.github.io/commscope-attendance/">
 <meta property="og:title" content="CommScope Contractor Attendance Portal - Sandeep Biswal G">
-<meta property="og:description" content="Check your CommScope contractor attendance online. Track daily logs and attendance records.">
+<meta property="og:description" content="Check your CommScope contractor attendance online. Track daily logs, shift schedules, and 2026–2027 public holidays.">
 <meta property="og:image" content="https://ugc.production.linktr.ee/3185d4c0-2ed6-4e02-b0e3-d464551e7f43_canva-design.png?io=true&size=avatar-v3_0">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://imsbg.github.io/commscope-attendance/">
 <meta name="twitter:title" content="CommScope Contractor Attendance Portal - Sandeep Biswal G">
-<meta name="twitter:description" content="Check your CommScope contractor attendance online. Track daily logs and attendance records.">
+<meta name="twitter:description" content="Check your CommScope contractor attendance online. Track daily logs, shift schedules, and 2026–2027 public holidays.">
 <meta name="twitter:image" content="https://ugc.production.linktr.ee/3185d4c0-2ed6-4e02-b0e3-d464551e7f43_canva-design.png?io=true&size=avatar-v3_0">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,7 +60,7 @@ a{text-decoration:none}
 
 /* Marquee */
 .marquee{width:100%;overflow:hidden;background:#111111;color:#ffffff;padding:12px 0;white-space:nowrap;box-sizing:border-box}
-.marquee-track{display:flex;width:max-content;animation:marquee-scroll 35s linear infinite}
+.marquee-track{display:flex;width:max-content;animation:marquee-scroll 42s linear infinite}
 .marquee-content{flex-shrink:0;padding-right:100px;font-family:'Hind','Inter',sans-serif;font-size:15px;font-weight:500;letter-spacing:.2px}
 @keyframes marquee-scroll{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
 .marquee:hover .marquee-track{animation-play-state:paused}
@@ -184,10 +184,10 @@ a{text-decoration:none}
 <div class="marquee">
   <div class="marquee-track">
     <div class="marquee-content">
-      दोस्तों, काम करते-करते बोर हो जाएँ तो खेलें Bingo और Tic Tac Toe (जीरो-कांटा)। वो भी Computer AI या फिर अपने दोस्तों के साथ। केवल देसी गेम्स वेबसाइट में 🎮
+      📢 नया अपडेट: 2027 की सभी सरकारी छुट्टियाँ (Public Holidays 2027) अब शिफ्ट कैलेंडर में जोड़ दी गई हैं! 📅 ✨ साथ ही दोस्तों, काम करते-करते बोर हो जाएँ तो खेलें Bingo और Tic Tac Toe (जीरो-कांटा) Computer AI या अपने दोस्तों के साथ — केवल देसी गेम्स वेबसाइट में 🎮
     </div>
     <div class="marquee-content" aria-hidden="true">
-      Dosto, kaam karte-karte bore ho jaayein toh khelein Bingo aur Tic Tac Toe (Zero-Kanta). Woh bhi Computer AI ya phir apne doston ke saath. Only on Desi Games Website 🎮
+      📢 New Update: 2027 Public Holidays have been added to the Shift Calendar (along with 2026)! 📅 ✨ Also dosto, kaam karte-karte bore ho jaayein toh khelein Bingo aur Tic Tac Toe (Zero-Kanta) Computer AI ya apne doston ke saath — Only on Desi Games Website 🎮
     </div>
   </div>
 </div>
@@ -307,7 +307,10 @@ a{text-decoration:none}
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-lg"><i class="fa-solid fa-calendar-days"></i></div>
                     <div>
-                        <h3 class="text-lg md:text-xl font-extrabold text-slate-800">Shift Calendar</h3>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <h3 class="text-lg md:text-xl font-extrabold text-slate-800">Shift Calendar</h3>
+                            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">2026 &amp; 2027 Holidays Added</span>
+                        </div>
                         <p id="sc-header-subtitle" class="text-xs text-slate-500">Switch between S1, S2 &amp; S3 or customize your pattern and timing</p>
                     </div>
                 </div>
@@ -394,6 +397,9 @@ a{text-decoration:none}
                     <button id="sc-all-holidays-btn" type="button" onclick="window.toggleAllHolidays()" aria-pressed="false">All holidays</button>
                 </div>
                 <div id="sc-holiday-list" class="space-y-2 flex-1 max-h-72 overflow-y-auto custom-scrollbar"></div>
+                <p class="text-[11px] text-slate-500 mt-3 bg-amber-50/80 border border-amber-200/80 rounded-xl p-2.5 leading-relaxed">
+                    <strong class="text-amber-900">Note:</strong> Employees whose weekly off coincides with a holiday can take a compensatory off within one month of the holiday.
+                </p>
             </aside>
         </div>
     </section>
@@ -473,16 +479,16 @@ function addGame(game) {
 }
 
 // 1. desiquoridor
-        addGame({
-            id: 'desiquoridor',
-            titleEn: 'Desi Quoridor',
-            titleOdia: 'ଦେଶୀ କ୍ୱୋରିଡୋର',
-            descEn: 'Desi Corridor & Center Crown Strategy Game',
-            descOdia: 'ଦେଶୀ ରଣନୀତି ଗଳି ଓ ରାଜମୁକୁଟ ବୋର୍ଡ ଖେଳ ।',
-            link: 'https://desiquoridor.netlify.app/',
-            logo: 'https://raw.githubusercontent.com/imsbg/Desi-Quoridor/3c2e8d4d0edba3e61b79aece2d3a34a93e7f8f51/public/favicon.svg',
-            featured: true
-        });
+addGame({
+    id: 'desiquoridor',
+    titleEn: 'Desi Quoridor',
+    titleOdia: 'ଦେଶୀ କ୍ୱୋରିଡୋର',
+    descEn: 'Desi Corridor & Center Crown Strategy Game',
+    descOdia: 'ଦେଶୀ ରଣନୀତି ଗଳି ଓ ରାଜମୁକୁଟ ବୋର୍ଡ ଖେଳ ।',
+    link: 'https://desiquoridor.netlify.app/',
+    logo: 'https://raw.githubusercontent.com/imsbg/Desi-Quoridor/3c2e8d4d0edba3e61b79aece2d3a34a93e7f8f51/public/favicon.svg',
+    featured: true
+});
 
 // 2. Bingo - 1 to 25
 addGame({
@@ -738,7 +744,10 @@ try {
 } catch (e) {}
 
 window.SEQUENCES={ACB:['A','C','B'],BC:['B','C']};
+
+// Combined Public Holidays for 2026 & 2027 (Official CommScope India Goa Circular)
 window.holidays2026={
+    // 2026 Public Holidays
     "2026-01-01":"New Year Day",
     "2026-01-26":"Republic Day",
     "2026-04-03":"Good Friday",
@@ -750,8 +759,23 @@ window.holidays2026={
     "2026-10-02":"Gandhi Jayanti",
     "2026-10-20":"Dussehra",
     "2026-12-19":"Goa Liberation Day",
-    "2026-12-25":"Christmas Day"
+    "2026-12-25":"Christmas Day",
+
+    // 2027 Public Holidays (Official Circular dated Nov 24, 2026)
+    "2027-01-01":"New Year Day",
+    "2027-01-26":"Republic Day",
+    "2027-03-22":"Holi",
+    "2027-03-26":"Good Friday",
+    "2027-04-14":"Birth Anniversary of Dr. Babasaheb Ambedkar",
+    "2027-05-01":"May Day",
+    "2027-05-17":"Eid-ul-zuha",
+    "2027-09-04":"Ganesh Chaturthi (1st day)",
+    "2027-10-02":"Gandhi Jayanti",
+    "2027-10-09":"Dussehra (Vijaya Dashmi)",
+    "2027-10-29":"Diwali",
+    "2027-12-25":"Christmas Day"
 };
+
 window.showAllHolidays=false;
 window.shiftTimingMode='standard';
 window.SHIFT_TIMINGS={
@@ -1040,29 +1064,32 @@ window.renderShiftCalendar=function(){
     const list=document.getElementById('sc-holiday-list');
     list.replaceChildren();
     const holidays=Object.keys(window.holidays2026).sort().filter(key=>{
-        if(window.showAllHolidays)return true;
         const d=new Date(`${key}T00:00:00`);
+        if(window.showAllHolidays){
+            return d.getFullYear()===year;
+        }
         return d.getFullYear()===year&&d.getMonth()===month;
     });
     const holidayHeading=document.getElementById('sc-holiday-heading');
-    if(holidayHeading)holidayHeading.innerHTML=`<i class="fa-solid fa-gift text-rose-500"></i> ${window.showAllHolidays?'All Holidays 2026':`Holidays ${year}`}`;
+    if(holidayHeading)holidayHeading.innerHTML=`<i class="fa-solid fa-gift text-rose-500"></i> ${window.showAllHolidays?`All Holidays ${year}`:`Holidays ${year}`}`;
 
     if(!holidays.length){
         const empty=document.createElement('div');
         empty.className='text-sm text-slate-400 text-center mt-2 bg-slate-50 p-4 rounded-xl border';
-        empty.textContent=window.showAllHolidays?'No holidays are configured.':'No public holidays this month';
+        empty.textContent=window.showAllHolidays?`No holidays configured for ${year}.`:'No public holidays this month';
         list.appendChild(empty);
     }
 
     holidays.forEach(key=>{
         const row=document.createElement('div');
-        row.className='p-3 bg-amber-50 border border-amber-200 rounded-xl text-sm flex justify-between gap-3';
+        row.className='p-3 bg-amber-50 border border-amber-200 rounded-xl text-sm flex justify-between gap-3 items-center';
         const dObj=new Date(`${key}T00:00:00`);
         const day=document.createElement('span');
         day.className='font-bold text-amber-700 whitespace-nowrap';
-        day.textContent=`${dObj.getDate()} ${monthNames[dObj.getMonth()].slice(0,3)}`;
+        const weekdayShort=dObj.toLocaleDateString('en-IN',{weekday:'short'});
+        day.textContent=`${dObj.getDate()} ${monthNames[dObj.getMonth()].slice(0,3)} (${weekdayShort})`;
         const name=document.createElement('span');
-        name.className='text-amber-900 font-semibold text-right';
+        name.className='text-amber-900 font-semibold text-right text-xs md:text-sm';
         name.textContent=window.holidays2026[key];
         row.append(day,name);
         list.appendChild(row);
