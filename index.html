@@ -63,7 +63,7 @@ a{text-decoration:none}
 .surface-card{background:rgba(255,255,255,.92);border:1px solid rgba(226,232,240,.95);box-shadow:0 18px 42px -12px rgba(15,23,42,.08),0 2px 8px rgba(15,23,42,.03),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(16px);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1)}
 
 /* Hero Section & New Site Announcement */
-.new-site-banner{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #c7d2fe;box-shadow:0 6px 18px -6px rgba(79,70,229,.18)}
+.new-site-banner{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 8px;border-radius:999px;background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #c7d2fe;box-shadow:0 6px 18px -6px rgba(79,70,229,.18)}
 .new-tag-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,#4f46e5,#10b981);color:#fff;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 3px 10px rgba(79,70,229,.28)}
 .hero-cta-btn{background:linear-gradient(135deg,#10b981,#059669);transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s cubic-bezier(.22,1,.36,1),filter .2s;will-change:transform}
 .hero-cta-btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px -6px rgba(16,185,129,.45);filter:brightness(1.04)}
@@ -228,9 +228,9 @@ a{text-decoration:none}
     <section class="surface-card rounded-3xl p-6 md:p-10 text-center relative overflow-hidden fade-in-up">
         <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-emerald-100/70 blur-3xl pointer-events-none" aria-hidden="true"></div>
         <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-indigo-100/70 blur-3xl pointer-events-none" aria-hidden="true"></div>
-        <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center">
+        <div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center">
 
-            <!-- Brand New Website SVG + NEW Tag -->
+            <!-- Brand New Website SVG + NEW Tag (Single Line on Desktop) -->
             <div class="new-site-banner mb-5 max-w-full">
                 <span class="new-tag-pill flex-shrink-0">
                     <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -238,7 +238,7 @@ a{text-decoration:none}
                     </svg>
                     NEW
                 </span>
-                <span class="text-xs sm:text-sm font-bold text-slate-700 text-left leading-snug">
+                <span class="text-xs sm:text-[13px] font-bold text-slate-700 text-left leading-snug md:whitespace-nowrap">
                     Now experience your attendance on our brand new website with better UI and experience!
                 </span>
             </div>
