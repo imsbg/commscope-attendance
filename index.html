@@ -27,7 +27,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&family=Hind:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&family=Hind:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@500;700&family=Noto+Sans+Oriya:wght@500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -35,35 +35,13 @@
 :root{--primary:#4f46e5;--card-bg:#fff;--page-bg:#f4f7fe;--text:#172033;--muted:#64748b;--line:#e6eaf2}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;min-height:100%;overscroll-behavior-y:contain}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:'Google Sans','Inter',sans-serif;color:var(--text);overflow-x:hidden;background:radial-gradient(ellipse at 10% 0%,rgba(99,102,241,.10),transparent 34%),radial-gradient(ellipse at 100% 20%,rgba(14,165,233,.08),transparent 30%),var(--page-bg);-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:'Google Sans','Inter','Noto Sans Oriya','Noto Sans Devanagari',sans-serif;color:var(--text);overflow-x:hidden;background:radial-gradient(ellipse at 12% 0%,rgba(99,102,241,.13),transparent 38%),radial-gradient(ellipse at 95% 18%,rgba(16,185,129,.10),transparent 34%),radial-gradient(ellipse at 50% 100%,rgba(14,165,233,.07),transparent 40%),var(--page-bg);-webkit-font-smoothing:antialiased}
 button,a,input,select{-webkit-tap-highlight-color:transparent}
 button{cursor:pointer}
 a{text-decoration:none}
 .custom-scrollbar::-webkit-scrollbar{width:6px;height:6px}
 .custom-scrollbar::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:8px}
 .custom-scrollbar::-webkit-scrollbar-thumb:hover{background:#94a3b8}
-
-/* Promo Banner */
-.promo-banner{isolation:isolate;position:sticky;top:0;overflow:hidden;width:100%;display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 20px;color:white;text-align:left;background:linear-gradient(110deg,#7c3aed,#db2777 36%,#f97316 72%,#facc15);background-size:220% 220%;animation:promoGradient 9s ease infinite;box-shadow:0 8px 28px #be185d33;z-index:1000;border-bottom:1px solid #ffffff59}
-.promo-banner:before{content:"";position:absolute;inset:-80% auto -80% -30%;width:22%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,#ffffff4d,transparent);animation:promoShine 5s ease-in-out infinite;z-index:-1;pointer-events:none}
-.promo-icon{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;padding:3px;overflow:hidden;border-radius:14px;background:#ffffff33;border:1px solid #ffffff7a;box-shadow:0 5px 16px #460a3229,inset 0 1px #ffffff73;backdrop-filter:blur(8px)}
-.promo-icon img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px}
-.promo-copy{min-width:0;display:flex;flex-direction:column;gap:2px}
-.promo-kicker{font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
-.promo-title{font-size:clamp(13px,2vw,16px);font-weight:800;line-height:1.3}
-.promo-subtitle{font-size:12px;opacity:.9;line-height:1.35}
-.promo-cta{flex:0 0 auto;display:inline-flex;align-items:center;gap:9px;margin-left:auto;padding:10px 16px;border-radius:999px;color:#9d174d;background:white;font-size:12px;font-weight:900;box-shadow:0 5px 18px #5007232e;transition:transform .24s cubic-bezier(.22,1,.36,1);white-space:nowrap}
-.promo-cta:hover{transform:translateY(-2px)}
-@keyframes promoGradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-@keyframes promoShine{0%,15%{left:-35%}50%,100%{left:130%}}
-@media(max-width:640px){.promo-banner{gap:10px;padding:11px 13px}.promo-icon{width:36px;height:36px;flex-basis:36px;border-radius:12px}.promo-icon img{border-radius:8px}.promo-kicker{font-size:9px}.promo-title{font-size:12px}.promo-subtitle{display:none}.promo-cta{padding:9px 12px;font-size:11px;gap:6px}}
-
-/* Marquee */
-.marquee{width:100%;overflow:hidden;background:#111111;color:#ffffff;padding:12px 0;white-space:nowrap;box-sizing:border-box}
-.marquee-track{display:flex;width:max-content;animation:marquee-scroll 42s linear infinite}
-.marquee-content{flex-shrink:0;padding-right:100px;font-family:'Hind','Inter',sans-serif;font-size:15px;font-weight:500;letter-spacing:.2px}
-@keyframes marquee-scroll{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
-.marquee:hover .marquee-track{animation-play-state:paused}
 
 /* Live Firebase visitor counter */
 #visitor-counter-float{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:35;display:flex;align-items:center;gap:9px;padding:10px 15px;border:1px solid #c7d2fe;border-radius:999px;background:rgba(255,255,255,.94);color:#1e293b;box-shadow:0 8px 28px #0f172a22;backdrop-filter:blur(14px);font-size:12px;font-weight:800;white-space:nowrap;max-width:calc(100vw - 150px)}
@@ -82,12 +60,22 @@ a{text-decoration:none}
 /* Surfaces & Cards */
 .app-header{border-bottom:1px solid #e2e8f0d9}
 .brand-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:white;background:linear-gradient(145deg,#6366f1,#4338ca);box-shadow:0 8px 18px #4f46e538}
-.surface-card{background:rgba(255,255,255,.9);border:1px solid rgba(226,232,240,.9);box-shadow:0 14px 36px -8px rgba(15,23,42,.08),0 2px 6px rgba(15,23,42,.03);backdrop-filter:blur(14px);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1)}
+.surface-card{background:rgba(255,255,255,.92);border:1px solid rgba(226,232,240,.95);box-shadow:0 18px 42px -12px rgba(15,23,42,.08),0 2px 8px rgba(15,23,42,.03),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(16px);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1)}
 
-/* Hero Check Attendance */
-.hero-cta-btn{transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s cubic-bezier(.22,1,.36,1),background-color .2s;will-change:transform}
-.hero-cta-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -6px rgba(16,185,129,.42)}
+/* Hero Section & New Site Announcement */
+.new-site-banner{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:linear-gradient(135deg,#eef2ff,#ecfdf5);border:1px solid #c7d2fe;box-shadow:0 6px 18px -6px rgba(79,70,229,.18)}
+.new-tag-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,#4f46e5,#10b981);color:#fff;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 3px 10px rgba(79,70,229,.28)}
+.hero-cta-btn{background:linear-gradient(135deg,#10b981,#059669);transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s cubic-bezier(.22,1,.36,1),filter .2s;will-change:transform}
+.hero-cta-btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px -6px rgba(16,185,129,.45);filter:brightness(1.04)}
 .hero-cta-btn:active{transform:translateY(0) scale(.98)}
+.hero-secondary-btn{transition:transform .24s cubic-bezier(.22,1,.36,1),box-shadow .24s,background-color .2s,border-color .2s}
+.hero-secondary-btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -8px rgba(79,70,229,.25)}
+.hero-secondary-btn:active{transform:translateY(0) scale(.98)}
+.lang-pill-btn{transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s,border-color .2s,background-color .2s}
+.lang-pill-btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px -4px rgba(79,70,229,.18)}
+.lang-pill-btn:active{transform:scale(.97)}
+.old-site-link{transition:all .2s ease}
+.old-site-link:hover{background:#f1f5f9;color:#1e293b;border-color:#cbd5e1}
 
 /* Games Cards */
 .game-card{position:relative;display:flex;align-items:center;gap:14px;padding:15px;border-radius:20px;background:#fff;border:1px solid #e6eaf2;box-shadow:0 4px 14px rgba(15,23,42,.04);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1),border-color .24s;will-change:transform}
@@ -181,28 +169,7 @@ a{text-decoration:none}
 
 <body class="antialiased">
 
-<div class="marquee">
-  <div class="marquee-track">
-    <div class="marquee-content">
-      📢 नया अपडेट: 2027 की सभी सरकारी छुट्टियाँ (Public Holidays 2027) अब शिफ्ट कैलेंडर में जोड़ दी गई हैं! 📅 ✨ साथ ही दोस्तों, काम करते-करते बोर हो जाएँ तो खेलें Bingo और Tic Tac Toe (जीरो-कांटा) Computer AI या अपने दोस्तों के साथ — केवल देसी गेम्स वेबसाइट में 🎮
-    </div>
-    <div class="marquee-content" aria-hidden="true">
-      📢 New Update: 2027 Public Holidays have been added to the Shift Calendar (along with 2026)! 📅 ✨ Also dosto, kaam karte-karte bore ho jaayein toh khelein Bingo aur Tic Tac Toe (Zero-Kanta) Computer AI ya apne doston ke saath — Only on Desi Games Website 🎮
-    </div>
-  </div>
-</div>
-
-<a id="promo-banner-link" href="https://imsbg.github.io/desigames/" target="_blank" rel="noopener noreferrer" class="promo-banner">
-    <span class="promo-icon" aria-hidden="true"><img src="https://imsbg.github.io/desigames/logo.svg" alt="Desi Games logo" loading="eager"></span>
-    <span class="promo-copy">
-        <span class="promo-kicker">Play Tic-Tac-Toe and Bingo against AI or challenge your friends in an exciting game of strategy and fun!</span>
-        <span class="promo-title">Play Desi Games</span>
-        <span class="promo-subtitle">Free online with AI or friends for free!</span>
-    </span>
-    <span class="promo-cta">Play now <i class="fa-solid fa-arrow-right"></i></span>
-</a>
-
-<a id="check-attendance-fab" href="https://tr.ee/GOA" target="_blank" rel="noopener noreferrer" class="fab fixed bottom-6 left-6 bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-3 rounded-full shadow-lg z-40 font-bold gap-2 btn-glow">
+<a id="check-attendance-fab" href="https://cmsc.pages.dev/" target="_blank" rel="noopener noreferrer" class="fab fixed bottom-6 left-6 bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-3 rounded-full shadow-lg z-40 font-bold gap-2 btn-glow">
     <i class="fa-solid fa-calendar-check text-lg"></i><span class="hidden sm:inline">Check Attendance</span>
 </a>
 <button id="chat-fab-btn" onclick="window.toggleChat()" class="fab fixed bottom-6 right-6 bg-indigo-600 hover:bg-indigo-700 text-white h-14 w-14 rounded-full shadow-xl z-[10000]" title="Let's Chat" aria-label="Open chat"><i class="fa-solid fa-message text-xl"></i></button>
@@ -236,7 +203,7 @@ a{text-decoration:none}
     <span class="visitor-live-dot" aria-hidden="true"></span>
     <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
     <span>Total visits</span>
-    <span id="visitor-count-number">—</span>
+    <span id="visitor-count-number">-</span>
     <span id="visitor-counter-status">Live</span>
 </div>
 
@@ -258,24 +225,76 @@ a{text-decoration:none}
 <div class="w-full max-w-5xl flex flex-col gap-7">
 
     <!-- 1. Check Attendance Hero Section -->
-    <section class="surface-card rounded-3xl p-6 md:p-9 text-center relative overflow-hidden fade-in-up">
-        <div class="absolute -top-24 -right-24 w-56 h-56 rounded-full bg-emerald-100/60 blur-3xl pointer-events-none" aria-hidden="true"></div>
-        <div class="absolute -bottom-24 -left-24 w-56 h-56 rounded-full bg-indigo-100/60 blur-3xl pointer-events-none" aria-hidden="true"></div>
-        <div class="relative z-10 max-w-xl mx-auto">
-            <div class="inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 px-3.5 py-1 text-xs font-extrabold tracking-wide mb-4">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> ATTENDANCE PORTAL
+    <section class="surface-card rounded-3xl p-6 md:p-10 text-center relative overflow-hidden fade-in-up">
+        <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-emerald-100/70 blur-3xl pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-indigo-100/70 blur-3xl pointer-events-none" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center">
+
+            <!-- Brand New Website SVG + NEW Tag -->
+            <div class="new-site-banner mb-5 max-w-full">
+                <span class="new-tag-pill flex-shrink-0">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 2L14.4 8.6L21 11L14.4 13.4L12 20L9.6 13.4L3 11L9.6 8.6L12 2Z" fill="currentColor"/>
+                    </svg>
+                    NEW
+                </span>
+                <span class="text-xs sm:text-sm font-bold text-slate-700 text-left leading-snug">
+                    Now experience your attendance on our brand new website with better UI and experience!
+                </span>
             </div>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-slate-800 tracking-tight mb-3">Check Your Daily Attendance</h2>
-            <p class="text-slate-600 text-sm md:text-base mb-6 leading-relaxed">View your contractor attendance logs and daily records directly on the official portal.</p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <a href="https://script.google.com/macros/s/AKfycby36cZoR7DPCNyMd7JF6Fx__dRbfM5BxUnoUZnAQTgGVnAyFkvkUqaibprU3eMkNgfl/exec" target="_blank" rel="noopener noreferrer" class="hero-cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold px-8 py-4 rounded-2xl shadow-lg text-base">
+
+            <div class="inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 px-3.5 py-1 text-[11px] font-extrabold tracking-wider uppercase mb-3">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Next-Gen Attendance Portal
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-800 tracking-tight mb-3">Check Your Daily Attendance</h2>
+            <p class="text-slate-600 text-sm md:text-base mb-7 leading-relaxed max-w-xl">
+                Faster lookup, cleaner design, and smoother shift tracking. Open our upgraded portal below or explore the interactive shift calendar right on this page.
+            </p>
+
+            <!-- Primary & Secondary Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 w-full sm:w-auto">
+                <a href="https://cmsc.pages.dev/" target="_blank" rel="noopener noreferrer" class="hero-cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-3 text-white font-extrabold px-8 py-4 rounded-2xl shadow-lg text-base">
                     <i class="fa-solid fa-calendar-check text-lg"></i>
                     <span>Check Attendance</span>
                     <i class="fa-solid fa-arrow-up-right-from-square text-sm opacity-90"></i>
                 </a>
-                <button type="button" onclick="window.scrollToShiftCalendar()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold px-6 py-4 rounded-2xl transition-colors text-sm">
-                    <i class="fa-solid fa-clock"></i>
-                    <span>View Shift Schedule</span>
+                <a href="https://cmsc.pages.dev/shift-calendar/" target="_blank" rel="noopener noreferrer" class="hero-secondary-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold px-7 py-4 rounded-2xl shadow-md text-base">
+                    <i class="fa-solid fa-calendar-days text-base"></i>
+                    <span>Shift Calendar</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-90"></i>
+                </a>
+            </div>
+
+            <!-- 3 Small Language Buttons -->
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-2">
+                <span class="text-xs font-bold text-slate-500 inline-flex items-center gap-1.5 mr-1">
+                    <i class="fa-solid fa-language text-indigo-500 text-sm"></i> Open in your language:
+                </span>
+                <a href="https://cmsc.pages.dev/" target="_blank" rel="noopener noreferrer" class="lang-pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200">
+                    <span>English</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-75"></i>
+                </a>
+                <a href="https://cmsc.pages.dev/odia/" target="_blank" rel="noopener noreferrer" class="lang-pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200" title="Open in Odia">
+                    <span>ଓଡ଼ିଆ</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-75"></i>
+                </a>
+                <a href="https://cmsc.pages.dev/hindi/" target="_blank" rel="noopener noreferrer" class="lang-pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200" title="Open in Hindi">
+                    <span>हिन्दी</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-75"></i>
+                </a>
+            </div>
+
+            <!-- Small Secondary Links: Old Attendance Site & In-Page Calendar -->
+            <div class="mt-5 pt-4 border-t border-slate-200/70 w-full flex flex-wrap items-center justify-center gap-2.5">
+                <a href="https://script.google.com/macros/s/AKfycby36cZoR7DPCNyMd7JF6Fx__dRbfM5BxUnoUZnAQTgGVnAyFkvkUqaibprU3eMkNgfl/exec" target="_blank" rel="noopener noreferrer" class="old-site-link inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 bg-white border border-slate-200 px-3.5 py-2 rounded-full shadow-sm">
+                    <i class="fa-solid fa-clock-rotate-left text-slate-400"></i>
+                    <span>Old Attendance Site</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-400"></i>
+                </a>
+                <button type="button" onclick="window.scrollToShiftCalendar()" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 bg-indigo-50/80 hover:bg-indigo-100 border border-indigo-200/80 px-3.5 py-2 rounded-full transition-colors">
+                    <i class="fa-solid fa-angles-down text-[11px]"></i>
+                    <span>View Built-in Shift Calendar Below</span>
                 </button>
             </div>
         </div>
@@ -314,8 +333,14 @@ a{text-decoration:none}
                         <p id="sc-header-subtitle" class="text-xs text-slate-500">Switch between S1, S2 &amp; S3 or customize your pattern and timing</p>
                     </div>
                 </div>
-                <div id="sc-active-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-extrabold">
-                    <i class="fa-solid fa-users"></i> <span id="sc-active-group-label">Group S1 · Jan 1: B</span>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <div id="sc-active-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-extrabold">
+                        <i class="fa-solid fa-users"></i> <span id="sc-active-group-label">Group S1 · Jan 1: B</span>
+                    </div>
+                    <a href="https://cmsc.pages.dev/shift-calendar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 text-xs font-extrabold transition-colors">
+                        <span>New Site Calendar</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
                 </div>
             </div>
 
@@ -337,10 +362,10 @@ a{text-decoration:none}
                 </div>
 
                 <div id="sc-today-summary" class="sc-today-summary" role="status" aria-live="polite">
-                    <div id="sc-today-letter" class="sc-today-letter">—</div>
+                    <div id="sc-today-letter" class="sc-today-letter">-</div>
                     <div class="min-w-0">
                         <div class="sc-today-heading">Today's shift (<span id="sc-today-group-tag">S1</span>)</div>
-                        <div id="sc-today-value" class="sc-today-value">Checking today's shift…</div>
+                        <div id="sc-today-value" class="sc-today-value">Checking today's shift...</div>
                         <div id="sc-today-date" class="sc-today-date"></div>
                     </div>
                 </div>
@@ -377,7 +402,7 @@ a{text-decoration:none}
                                 <option value="standard" selected>Standard (default)</option>
                                 <option value="early">Early shift (1 hour earlier)</option>
                             </select>
-                            <p id="timing-hint-text" class="text-[10px] text-slate-500 mt-1.5">Standard: A 8 AM–4 PM · B 4 PM–12 AM · C 12 AM–8 AM</p>
+                            <p id="timing-hint-text" class="text-[10px] text-slate-500 mt-1.5">Standard: A 8 AM-4 PM · B 4 PM-12 AM · C 12 AM-8 AM</p>
                         </div>
                         <p id="pattern-note-text" class="text-[11px] text-slate-500">Quick-select S1, S2, or S3 above to switch your shift group instantly.</p>
                     </div>
@@ -405,13 +430,13 @@ a{text-decoration:none}
     </section>
 
     <!-- 4. Suggestions for Contractors -->
-    <section class="rounded-3xl p-6 md:p-8 border border-amber-200 bg-gradient-to-br from-amber-50 to-white fade-in-up" style="animation-delay:.16s">
+    <section class="rounded-3xl p-6 md:p-8 border border-amber-200 bg-gradient-to-br from-amber-50 to-white shadow-sm fade-in-up" style="animation-delay:.16s">
         <div class="flex items-start gap-4">
             <div class="bg-amber-100 text-amber-600 w-12 h-12 flex-shrink-0 rounded-2xl flex items-center justify-center text-xl"><i class="fa-solid fa-lightbulb"></i></div>
             <div>
                 <h3 class="text-lg md:text-xl font-bold text-amber-950 mb-2">Suggestions for Contractors</h3>
                 <p class="text-amber-900 text-sm md:text-base mb-3">Dear contractors, kindly add features like allowing employees to see their punch-in and punch-out timing.</p>
-                <p class="text-amber-900 text-sm md:text-base mb-4">Bring a dynamic shift calendar—when a user searches their ID, it should show their specific shift for a better touch.</p>
+                <p class="text-amber-900 text-sm md:text-base mb-4">Bring a dynamic shift calendar so when a user searches their ID, it shows their specific shift for a better touch.</p>
                 <p class="text-amber-950 text-sm font-bold bg-amber-100 p-3 rounded-xl"><i class="fa-solid fa-arrows-rotate mr-2"></i>Also, please try to update the data daily!</p>
             </div>
         </div>
@@ -779,8 +804,8 @@ window.holidays2026={
 window.showAllHolidays=false;
 window.shiftTimingMode='standard';
 window.SHIFT_TIMINGS={
-    standard:{A:{full:'8 AM–4 PM',compact:'8 AM–4 PM'},B:{full:'4 PM–12 AM',compact:'4 PM–12 AM'},C:{full:'12 AM–8 AM',compact:'12 AM–8 AM'}},
-    early:{A:{full:'7 AM–3 PM',compact:'7 AM–3 PM'},B:{full:'3 PM–11 PM',compact:'3 PM–11 PM'},C:{full:'11 PM–7 AM',compact:'11 PM–7 AM'}}
+    standard:{A:{full:'8 AM-4 PM',compact:'8 AM-4 PM'},B:{full:'4 PM-12 AM',compact:'4 PM-12 AM'},C:{full:'12 AM-8 AM',compact:'12 AM-8 AM'}},
+    early:{A:{full:'7 AM-3 PM',compact:'7 AM-3 PM'},B:{full:'3 PM-11 PM',compact:'3 PM-11 PM'},C:{full:'11 PM-7 AM',compact:'11 PM-7 AM'}}
 };
 
 window.getCurrentPattern=function(){
@@ -811,8 +836,8 @@ window.saveLocalShiftTiming=function(){
     const hint = document.getElementById('timing-hint-text');
     if (hint) {
         hint.textContent = window.shiftTimingMode === 'early'
-            ? 'Early: A 7 AM–3 PM · B 3 PM–11 PM · C 11 PM–7 AM'
-            : 'Standard: A 8 AM–4 PM · B 4 PM–12 AM · C 12 AM–8 AM';
+            ? 'Early: A 7 AM-3 PM · B 3 PM-11 PM · C 11 PM-7 AM'
+            : 'Standard: A 8 AM-4 PM · B 4 PM-12 AM · C 12 AM-8 AM';
     }
     try{localStorage.setItem('commspace_shift_timing',window.shiftTimingMode)}catch(e){}
 };
